@@ -22,7 +22,7 @@
 	     <h2>${param.num}번 버스의 정보</h2>
 	     <hr>
 	     <c:catch var="ex">
-	     	<c:import var="xmldata" url="http://ws.bus.go.kr/api/rest/busRouteInfo/getBusRouteList?serviceKey=%2BjzsSyNtwmcqxUsGnflvs3rW2oceFvhHR8AFkM3ao%2Fw50hwHXgGyPVutXw04uAXvrkoWgkoScvvhlH7jgD4%2FRQ%3D%3D&strSrch=${param.num }" />
+	     	<c:import var="xmldata" url="http://ws.bus.go.kr/api/rest/busRouteInfo/getBusRouteList?serviceKey=YOUR_SERVICE_KEY&strSrch=${param.num }" />
 	        <x:parse xml="${xmldata }" varDom="xdata" />
 	        <x:if select="$xdata//headerCd = 0">
 	        	<c:set var="busnum" value="${ param.num }"/>

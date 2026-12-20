@@ -21,7 +21,7 @@
 			<h1>위도경도는!!</h1>
 			<c:catch var="err">  
 			  <c:import var="data" 
- url="https://maps.googleapis.com/maps/api/geocode/xml?language=ko&key=AIzaSyCymy5ucS__gaVvSVE_udW4SSO2fLn8MnE" charEncoding="UTF-8">
+ url="https://maps.googleapis.com/maps/api/geocode/xml?language=ko&key=YOUR_GOOGLE_API_KEY" charEncoding="UTF-8">
    <c:param name="address" value="${param.home}"/>
   </c:import>
   <x:parse varDom="wrss" xml="${data}"></x:parse>

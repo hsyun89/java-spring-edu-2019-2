@@ -60,7 +60,7 @@ public class RLeaflet {
 			r.eval("library(dplyr)");
 			r.eval("library(htmlwidgets)");
 			r.eval("library(ggmap)");
-			r.eval("register_google(key='AIzaSyD-nx_y7aBlJgfgVZRaIwMbnShQJsxpryY')");
+			r.eval("register_google(key='YOUR_GOOGLE_API_KEY')");
 			r.eval("mk <- geocode(enc2utf8('서울특별시 강남구 역삼동 테헤란로 212'), source = 'google')");
 			r.eval("lan <- mk$lon");
 			r.eval("lat <- mk$lat");
